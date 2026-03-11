@@ -1,0 +1,102 @@
+.signin-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  gap: 2rem;
+}
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 20px;
+}
+
+.logo-circle {
+  width: 40px;
+  height: 40px;
+  fill: #25D366;
+}
+
+.brand-name {
+  color: #41525d;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.signup-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.card-header h2 {
+  color: #41525d;
+  margin-bottom: 0.5rem;
+  font-weight: 300;
+  font-size: 1.8rem;
+}
+
+.card-header p {
+  color: #8696a0;
+  font-size: 0.9rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  color: #3b4a54;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  padding: 0.75rem;
+  border: 1px solid #e9edef;
+  border-radius: 3px;
+  outline: none;
+  font-size: 1rem;
+  background-color: #f0f2f5;
+}
+
+.btn-signup {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #00a884;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.login-link {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #3b4a54;
+}
+
+.login-link a {
+  color: #00a884;
+  text-decoration: none;
+  font-weight: 600;
+}

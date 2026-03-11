@@ -1,0 +1,294 @@
+.outer-main-box{
+    display: flex;
+    height: 100dvh;
+
+}
+.left-box{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgb(208, 205, 205);
+    
+}
+.right-box{
+    width: 75%;
+     display: flex;
+    flex-direction: column;
+}
+
+.left-box-upper-box{
+    width: 100%;
+    height: 13dvh;
+    background-color: rgb(242, 241, 241);
+    border-bottom: 1px solid rgb(208, 205, 205);
+    
+}
+.upper-disc{
+    height: 7dvh;
+    border-bottom: 1px solid rgb(208, 205, 205);
+}
+
+.search-box{
+    height: 6dvh;
+    width: 100%;
+    padding: 10px 12px;
+    position: relative;
+}
+
+.search-box .search-btn {
+  position: absolute;
+  top: 12%;
+  background: none;
+  border: none;
+  font-size: 30px;
+  margin-left: 10px;
+}
+.search-box input{
+    width: 100%;
+    height: 4dvh;
+    padding: 8px 50px;
+    border-radius: 5px ;
+    border: 1px solid rgb(208, 205, 205);;
+}
+
+.search-box input:focus{
+    outline: none;
+    
+}
+
+
+.left-box-bottom-box{
+    height: calc(100dvh - 13dvh);
+    background-color: white;
+     
+         overflow: auto;
+
+}
+
+.right-box-upper-box{
+    height: 7dvh;
+    background-color:rgb(242, 241, 241);
+    border-bottom: 1px solid rgb(208, 205, 205);
+}
+
+.right-box-bottom-box{
+    height: 7dvh;
+    background-color:rgb(242, 241, 241);
+    border-top: 1px solid rgb(208, 205, 205);
+}
+.content-left-box:hover{
+    background-color: rgb(213, 211, 211);
+}
+.content-left-box{
+    height: 7dvh;
+    padding: 12px 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.profile-pic{
+    width: 6dvh;
+    height: 6dvh;
+}
+
+.profile-pic img{
+    width: 5dvh;
+    height: 5dvh;
+    border-radius: 50% 50%;
+    object-fit: cover;
+}
+.about-profile{
+    width: 100%;
+}
+.flex-username{
+    
+    display: flex;
+    gap: 10px;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.flex-username a{
+    text-decoration: none;
+    color: black;
+}
+.flex-username p{
+     font-size: 14px;
+    color:  rgb(100, 99, 99);
+    font-weight: 300;
+}
+.flex-username h3{
+    margin: 2px 0 0 0;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.flex-tick{
+    margin-top: 5px;
+    display: flex;
+    gap: 1px;
+    align-items: center;
+}
+
+.flex-tick p{
+    font-size: 14px;
+    color:  rgb(100, 99, 99);
+    font-weight: 300;
+}
+.flex-tick img{
+    width: 25px;
+}
+
+.line{
+    width: 83%;
+    background-color:  rgb(208, 205, 205);
+    height: 0.5px;
+    margin: 0 0 0 auto;
+}
+
+.upper-disc{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.profile{
+    margin: 10px 20px;
+}
+.profile img{
+  width: 5dvh;
+    height: 5dvh;
+    border-radius: 50% 50%;
+    object-fit: cover;   
+}
+
+.right-upper-image{
+    display: flex;
+
+}
+
+.right-upper-image img{
+     width: 3dvh;
+    height: 3dvh;
+    object-fit: cover;
+    margin-right: 35px;
+    margin-top: 20px;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile h3{
+    font-size: 25px;
+    font-weight: 400;
+    font-family: sans-serif;
+}
+
+.profile-content{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    align-items: center;
+}
+
+.profile-content img{
+    width: 5dvh;
+    height: 5dvh;
+    border-radius: 50% 50%;
+    object-fit: cover;   
+}
+
+.profile-content-right img{
+    border-radius: 0;
+     width: 3dvh;
+    height: 3dvh;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.profile-content-image{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.profile-content{
+    display: none;
+}
+
+.profile-content:target{
+    display: flex;
+}
+
+.right-box-middle-box{
+ height: calc(100dvh - 14dvh);
+ background-color:	#ece5dd;
+ padding: 0 100px;
+ overflow: auto;
+}
+
+.chat-box{
+   
+    display: none; 
+}
+
+.chat-box:target{
+     display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.chat-text{
+    padding: 8px 40px 8px 8px;
+    max-width: 40%;
+   
+}
+
+.chat-text span{
+    font-size: 15px;
+}
+.chat{
+    width: 100%;
+}
+.l{
+    margin: 0 auto 0 0; 
+    background-color: white;
+    border-radius: 12px 12px 12px 0;
+}
+.r{
+    margin: 0 0 0 auto;
+    background-color:	#dcf8c6;
+    border-radius:   12px 12px 0 12px ;
+}
+
+.inner-right-bottom{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    align-items: center;
+    gap:10px;
+}
+.inner-right-bottom p{
+    font-size: 25px;
+}
+input{
+    border: 1px solid rgb(217, 213, 213);
+    height: 4dvh;
+    width: 100%;
+    border-radius: 5px;
+}
+.inner-right-bottom img{
+    height: 3dvh;
+    width: 3dvh;
+}
+
+input:focus{
+    outline: none;
+}
+
